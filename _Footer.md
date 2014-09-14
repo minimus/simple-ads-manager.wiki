@@ -1,0 +1,1 @@
+Simple Ads Manager by [Home Page](http://www.simplelib.com/?p=480)
