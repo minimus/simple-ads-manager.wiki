@@ -1,1 +1,1 @@
-Welcome to the simple-ads-manager wiki!
+Welcome to the Simple Ads Manager wiki!
