@@ -36,5 +36,5 @@ Simple Ads Manager is easy to use plugin providing a flexible logic of displayin
 
 1. English
 1. Russian
-1. German by [Fabian Krenzler](http://www.ktraces.de/) and Ulrich Simon
+1. German by [Fabian Krenzler](http://www.ktraces.de/) and **Ulrich Simon**
 1. Belarusian by Alexander Ovsov ([Web Geek Sciense](http://webhostinggeeks.com/science/))
